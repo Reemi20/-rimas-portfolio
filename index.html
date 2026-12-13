@@ -1,31 +1,37 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Rimas Alwassabi — Portfolio</title>
-  <meta name="claude:search" content="A personal portfolio website for a computer science student, with a dark charcoal and navy design and soft purple accents. Visitors read an introduction, experience timeline, featured projects with a poster and a video, skills, education, verifiable certifications and contact links. It resembles a developer portfolio or personal resume site.">
+
   <meta name="description" content="Rimas Alwassabi — Computer Science student at Effat University focused on software engineering, web development and data analytics.">
   <meta name="theme-color" content="#0e1016">
 
-  <!-- Fonts (Google Fonts) -->
+  <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <!-- Icons (Font Awesome, as in the Effat tutorial) -->
+
+  <!-- Font Awesome -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  <!-- Your stylesheet -->
-  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Correct stylesheet path -->
+  <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-  <!-- ============ NAVIGATION ============ -->
+  <!-- NAVIGATION -->
   <header class="navbar" id="navbar">
     <nav class="nav-content" aria-label="Main">
       <a href="#home" class="logo">Rimas<span>.</span></a>
+
       <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
         <i class="fas fa-bars"></i>
       </button>
+
       <ul class="nav-links" id="navLinks">
         <li><a href="#about">About</a></li>
         <li><a href="#experience">Experience</a></li>
@@ -39,41 +45,63 @@
 
   <main>
 
-    <!-- ============ HOME / HERO ============ -->
+    <!-- HOME / HERO -->
     <section id="home" class="hero">
       <div class="hero-content">
+
         <div class="profile-chip">
           <span class="avatar" aria-hidden="true">RA</span>
           <span><b>Computer Science student</b>Effat University · Jeddah</span>
         </div>
+
         <h1>Rimas Alwassabi</h1>
+
         <p class="intro">
           Computer Science student focused on software engineering, web development and data
           analytics — with a background in graphic design that shapes how I build interfaces.
         </p>
-        <p class="available"><span class="dot"></span> Open to internships and early-career opportunities</p>
+
+        <p class="available">
+          <span class="dot"></span>
+          Open to internships and early-career opportunities
+        </p>
+
         <div class="hero-buttons">
-          <a href="#projects" class="btn btn-primary">Explore my projects <i class="fas fa-arrow-down"></i></a>
+          <a href="#projects" class="btn btn-primary">
+            Explore my projects <i class="fas fa-arrow-down"></i>
+          </a>
           <a href="#contact" class="btn btn-secondary">Contact me</a>
         </div>
+
         <div class="hero-social">
-          <a href="https://github.com/Reemi20" target="_blank" rel="noopener" aria-label="GitHub profile"><i class="fab fa-github"></i> Reemi20</a>
-          <a href="https://www.linkedin.com/in/rimas-alwassabi-447bab334" target="_blank" rel="noopener" aria-label="LinkedIn profile"><i class="fab fa-linkedin"></i> LinkedIn</a>
+          <a href="https://github.com/Reemi20" target="_blank" rel="noopener" aria-label="GitHub profile">
+            <i class="fab fa-github"></i> Reemi20
+          </a>
+          <a href="https://www.linkedin.com/in/rimas-alwassabi-447bab334" target="_blank" rel="noopener" aria-label="LinkedIn profile">
+            <i class="fab fa-linkedin"></i> LinkedIn
+          </a>
         </div>
+
       </div>
 
-      <!-- Hero picture: the SkillSwap poster and the Ibtikar Art ad -->
+      <!-- Hero images and video -->
       <div class="hero-visual" aria-hidden="true">
         <figure class="poster-card">
-          <img src="images/projects/skillswap-poster.jpg" alt="">
+          <img src="skillswap-poster.jpg" alt="">
         </figure>
+
         <figure class="phone">
-          <video class="hero-video" src="videos/ibtikar-art-ad-en.mp4" poster="images/projects/ibtikar-art-ad-cover.jpg" autoplay muted loop playsinline></video>
+          <video
+            class="hero-video"
+            src="ibtikar-art-ad-en.mp4"
+            poster="ibtikar-art-ad-cover.jpg"
+            autoplay muted loop playsinline>
+          </video>
         </figure>
       </div>
     </section>
 
-    <!-- ============ HIGHLIGHTS ============ -->
+    <!-- HIGHLIGHTS -->
     <div class="stats" aria-label="Highlights">
       <div><b>13</b><span>certifications</span></div>
       <div><b>3</b><span>training placements</span></div>
@@ -81,17 +109,20 @@
       <div><b>2</b><span>languages</span></div>
     </div>
 
-    <!-- ============ ABOUT ============ -->
+    <!-- ABOUT -->
     <section id="about" class="about">
       <div class="container about-grid">
+
         <div>
           <h2 class="section-title">About me</h2>
+
           <p>
             I'm a Computer Science student at Effat University in Jeddah (2024 – 2028), interested
             in software engineering, web development and data analytics. My projects cover building
             responsive, bilingual websites and specifying and designing software systems —
             requirements, use cases, UML models, architecture and business models.
           </p>
+
           <p>
             Before university I trained in graphic design — brand identity, typography and visual
             design for events — and completed a feasibility-study training with a Jeddah charity.
@@ -99,113 +130,185 @@
             have been properly thought through.
           </p>
         </div>
+
         <ul class="facts">
-          <li><i class="fas fa-graduation-cap"></i><span><b>BE Computer Science</b>Effat University · Class of 2028</span></li>
-          <li><i class="fas fa-layer-group"></i><span><b>Focus areas</b>Software engineering · Web development · Data analytics</span></li>
-          <li><i class="fas fa-language"></i><span><b>Languages</b>Arabic (native) · English (full professional)</span></li>
-          <li><i class="fas fa-briefcase"></i><span><b>Looking for</b>Internships and early-career roles</span></li>
+          <li>
+            <i class="fas fa-graduation-cap"></i>
+            <span><b>BE Computer Science</b>Effat University · Class of 2028</span>
+          </li>
+          <li>
+            <i class="fas fa-layer-group"></i>
+            <span><b>Focus areas</b>Software engineering · Web development · Data analytics</span>
+          </li>
+          <li>
+            <i class="fas fa-language"></i>
+            <span><b>Languages</b>Arabic (native) · English (full professional)</span>
+          </li>
+          <li>
+            <i class="fas fa-briefcase"></i>
+            <span><b>Looking for</b>Internships and early-career roles</span>
+          </li>
         </ul>
+
       </div>
     </section>
 
-    <!-- ============ EXPERIENCE ============ -->
+    <!-- EXPERIENCE -->
     <section id="experience" class="experience">
       <div class="container">
+
         <h2 class="section-title">Experience</h2>
         <p class="section-sub">Training placements in graphic design and feasibility studies.</p>
+
         <ol class="timeline">
+
           <li class="job">
             <p class="job-date">Feb 2024 – Apr 2024 · 3 months</p>
             <div>
               <h3>Graphic Design Trainee</h3>
               <p class="job-org">Professional Events Industry Association (PEIA) · Jeddah</p>
-              <p>Completed a graphic design training placement, gaining hands-on experience designing visual materials and producing identities and creative graphics for events and professional occasions.</p>
+              <p>
+                Completed a graphic design training placement, gaining hands-on experience
+                designing visual materials and producing identities and creative graphics
+                for events and professional occasions.
+              </p>
             </div>
           </li>
+
           <li class="job">
             <p class="job-date">Feb 2024 · 1 month</p>
             <div>
               <h3>Feasibility Study &amp; Graphic Design Trainee</h3>
               <p class="job-org">Oyoon Jeddah Charity · Jeddah</p>
-              <p>Completed a one-month training programme focused on graphic design and applying practical feasibility studies, building professional skills that support community projects.</p>
+              <p>
+                Completed a one-month training programme focused on graphic design and applying
+                practical feasibility studies, building professional skills that support
+                community projects.
+              </p>
             </div>
           </li>
+
           <li class="job">
             <p class="job-date">Dec 2023 – Jan 2024 · 2 months</p>
             <div>
               <h3>Graphic Designer</h3>
               <p class="job-org">Noor Business Academy</p>
-              <p>Learned graphic design in Adobe Photoshop, Illustrator and InDesign — colour theory, typography, layout and visual hierarchy — and created a complete brand identity as a final project: logo, colour palette, type selection and visual style guidelines.</p>
+              <p>
+                Learned graphic design in Adobe Photoshop, Illustrator and InDesign — colour
+                theory, typography, layout and visual hierarchy — and created a complete brand
+                identity as a final project: logo, colour palette, type selection and visual
+                style guidelines.
+              </p>
             </div>
           </li>
+
         </ol>
       </div>
     </section>
 
-    <!-- ============ PROJECTS ============ -->
+    <!-- PROJECTS -->
     <section id="projects" class="projects">
       <div class="container">
+
         <h2 class="section-title">Featured projects</h2>
-        <p class="section-sub">Two projects that show how I combine engineering, business thinking and design.</p>
+        <p class="section-sub">
+          Two projects that show how I combine engineering, business thinking and design.
+        </p>
 
         <div class="project-list">
 
-          <!-- Project 1: SkillSwap -->
+          <!-- SkillSwap -->
           <article class="project">
-            <a class="project-media" href="images/projects/skillswap-poster.jpg" target="_blank" rel="noopener" aria-label="Open the full SkillSwap poster">
-              <img src="images/projects/skillswap-poster.jpg" alt="SkillSwap project poster: the problem, solution, how it works, business model, projected revenue and costs, and SDG alignment" loading="lazy">
-              <span class="media-hint"><i class="fas fa-expand"></i> View full poster</span>
+
+            <a class="project-media" href="skillswap-poster.jpg" target="_blank" rel="noopener" aria-label="Open the full SkillSwap poster">
+              <img
+                src="skillswap-poster.jpg"
+                alt="SkillSwap project poster"
+                loading="lazy">
+              <span class="media-hint">
+                <i class="fas fa-expand"></i> View full poster
+              </span>
             </a>
+
             <div class="project-info">
               <p class="project-meta">CS3151 Software Engineering · Fall 2026 · Team of 2</p>
               <h3>SkillSwap</h3>
               <p class="tagline">Learn. Share. Grow. — your skill is your currency.</p>
               <p class="status">Requirements, design &amp; business plan · not yet implemented</p>
+
               <p>
                 A peer-to-peer platform where people trade skills instead of paying for lessons:
                 you list what you can teach and what you want to learn, and SkillSwap matches you
                 with people whose skills complement yours — for students, professionals,
                 freelancers and lifelong learners.
               </p>
+
               <ul class="highlights">
                 <li>54-page Software Requirements Specification: 25 functional and 10 quality requirements, 8 consolidated use cases</li>
                 <li>Context, sequence and UML class models, a layered architecture and design patterns (Adapter, Strategy, State, Observer, Repository)</li>
                 <li>Business model with three revenue streams — premium subscriptions, university and institutional partnerships — and a first-year financial projection</li>
                 <li>Aligned with UN SDGs 4, 8, 10 and 17 and Saudi Vision 2030</li>
               </ul>
+
               <div class="project-tech">
-                <span>Requirements engineering</span><span>UML</span><span>Architecture</span><span>Business model</span><span>UI prototyping</span>
+                <span>Requirements engineering</span>
+                <span>UML</span>
+                <span>Architecture</span>
+                <span>Business model</span>
+                <span>UI prototyping</span>
               </div>
-              <p class="role"><b>My part:</b> a full two-person collaboration with Sadeen Alshammari — we worked together on every phase, from the market study and requirements to the models, architecture, prototype and poster.</p>
+
+              <p class="role">
+                <b>My part:</b> a full two-person collaboration with Sadeen Alshammari —
+                we worked together on every phase, from the market study and requirements
+                to the models, architecture, prototype and poster.
+              </p>
             </div>
           </article>
 
-          <!-- Project 2: Ibtikar Art -->
+          <!-- Ibtikar Art -->
           <article class="project">
+
             <div class="project-media is-video">
-              <video src="videos/ibtikar-art-ad-en.mp4" poster="images/projects/ibtikar-art-ad-cover.jpg" controls muted loop playsinline preload="metadata"
-                     aria-label="Ibtikar Art promotional ad, about 40 seconds"></video>
+              <video
+                src="ibtikar-art-ad-en.mp4"
+                poster="ibtikar-art-ad-cover.jpg"
+                controls muted loop playsinline preload="metadata"
+                aria-label="Ibtikar Art promotional ad, about 40 seconds">
+              </video>
             </div>
+
             <div class="project-info">
               <p class="project-meta">Web development &amp; motion design · Solo project</p>
               <h3>Ibtikar Art</h3>
               <p class="tagline">A creative studio brand — website and promotional ad.</p>
               <p class="status">Working website · Promotional video</p>
+
               <p>
-                A bilingual creative studio offering AI marketing videos, motion graphics and visual
-                identity design. I built the studio's landing website from scratch with plain HTML,
-                CSS and JavaScript, alongside a 40-second promotional ad.
+                A bilingual creative studio offering AI marketing videos, motion graphics and
+                visual identity design. I built the studio's landing website from scratch with
+                plain HTML, CSS and JavaScript, alongside a 40-second promotional ad.
               </p>
+
               <ul class="highlights">
                 <li>One-click English ⇄ Arabic switch that also flips the whole layout to right-to-left</li>
                 <li>Responsive layout with a mobile menu</li>
                 <li>Contact form that turns the visitor's answers into a ready-to-send WhatsApp message</li>
                 <li>Vertical motion-graphics ad presenting the studio's services — video ads, motion graphics, visual identity, websites and campaigns</li>
               </ul>
+
               <div class="project-tech">
-                <span>HTML</span><span>CSS</span><span>JavaScript</span><span>RTL / i18n</span><span>Motion graphics</span><span>Branding</span>
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>RTL / i18n</span>
+                <span>Motion graphics</span>
+                <span>Branding</span>
               </div>
-              <p class="role"><b>My part:</b> I designed and built the whole project myself.</p>
+
+              <p class="role">
+                <b>My part:</b> I designed and built the whole project myself.
+              </p>
             </div>
           </article>
 
@@ -213,13 +316,15 @@
       </div>
     </section>
 
-    <!-- ============ SKILLS ============ -->
+    <!-- SKILLS -->
     <section id="skills" class="skills">
       <div class="container">
+
         <h2 class="section-title">Skills</h2>
         <p class="section-sub">Grouped by where I've actually used them.</p>
-        <!-- EDIT ME: add more languages/tools you've used as new <span> tags -->
+
         <div class="skills-grid">
+
           <article class="skill-card">
             <h3><i class="fas fa-code"></i> Web development</h3>
             <div class="tags">
@@ -228,6 +333,7 @@
             </div>
             <p class="used">Used in: Ibtikar Art</p>
           </article>
+
           <article class="skill-card">
             <h3><i class="fas fa-diagram-project"></i> Software engineering</h3>
             <div class="tags">
@@ -236,6 +342,7 @@
             </div>
             <p class="used">Used in: SkillSwap</p>
           </article>
+
           <article class="skill-card">
             <h3><i class="fas fa-pen-nib"></i> Design</h3>
             <div class="tags">
@@ -244,6 +351,7 @@
             </div>
             <p class="used">Used in: PEIA, Noor Business Academy, Ibtikar Art</p>
           </article>
+
           <article class="skill-card">
             <h3><i class="fas fa-chart-line"></i> Business &amp; strategy</h3>
             <div class="tags">
@@ -252,6 +360,7 @@
             </div>
             <p class="used">Used in: Oyoon Jeddah, SkillSwap</p>
           </article>
+
           <article class="skill-card">
             <h3><i class="fas fa-screwdriver-wrench"></i> Tools, AI &amp; DevOps</h3>
             <div class="tags">
@@ -261,6 +370,7 @@
             </div>
             <p class="used">Used in: Google, IBM and Coursera certifications</p>
           </article>
+
           <article class="skill-card personal">
             <h3><i class="fas fa-user-check"></i> Personal skills</h3>
             <div class="tags">
@@ -269,14 +379,17 @@
             </div>
             <p class="used">How I work in teams and on deadlines</p>
           </article>
+
         </div>
       </div>
     </section>
 
-    <!-- ============ EDUCATION & CERTIFICATIONS ============ -->
+    <!-- EDUCATION & CERTIFICATIONS -->
     <section id="education" class="education">
       <div class="container">
+
         <h2 class="section-title">Education &amp; certifications</h2>
+
         <article class="edu-card">
           <div class="edu-icon"><i class="fas fa-building-columns"></i></div>
           <div>
@@ -290,6 +403,7 @@
             </div>
           </div>
         </article>
+
         <article class="edu-card">
           <div class="edu-icon"><i class="fas fa-school"></i></div>
           <div>
@@ -302,7 +416,6 @@
         <h3 class="sub-title" id="certifications">Certifications <span class="count">13</span></h3>
         <p class="section-sub">Ten of these link straight to Coursera so anyone can verify them.</p>
 
-        <!-- To add a certificate: copy one <li class="cred"> block and change the text and the verify code -->
         <div class="cred-group">
           <h4 class="cred-group-title"><i class="fas fa-wand-magic-sparkles"></i> Artificial intelligence</h4>
           <ul class="cred-grid">
@@ -313,6 +426,7 @@
             <li class="cred"><p class="cred-kind">Course · Nov 2026</p><h4>Stay Ahead of the AI Curve</h4><p class="cred-issuer">Google · Coursera</p><a class="verify" href="https://coursera.org/verify/8R9TIZSDKOXL" target="_blank" rel="noopener">Verify <i class="fas fa-arrow-up-right-from-square"></i></a></li>
           </ul>
         </div>
+
         <div class="cred-group">
           <h4 class="cred-group-title"><i class="fas fa-cloud"></i> Cloud &amp; DevOps</h4>
           <ul class="cred-grid">
@@ -320,6 +434,7 @@
             <li class="cred"><p class="cred-kind">Certificate</p><h4>Introduction to Containers w/ Docker, Kubernetes &amp; OpenShift</h4><p class="cred-issuer">Listed on my LinkedIn profile</p></li>
           </ul>
         </div>
+
         <div class="cred-group">
           <h4 class="cred-group-title"><i class="fas fa-lightbulb"></i> Business, strategy &amp; innovation</h4>
           <ul class="cred-grid">
@@ -329,6 +444,7 @@
             <li class="cred"><p class="cred-kind">Guided project · Nov 2026</p><h4>Design Brainstorming Diagrams for Businesses with Creately</h4><p class="cred-issuer">Coursera Project Network</p><a class="verify" href="https://coursera.org/verify/1U4QQ30SQOHZ" target="_blank" rel="noopener">Verify <i class="fas fa-arrow-up-right-from-square"></i></a></li>
           </ul>
         </div>
+
         <div class="cred-group">
           <h4 class="cred-group-title"><i class="fas fa-user-graduate"></i> Personal &amp; professional development</h4>
           <ul class="cred-grid">
@@ -342,46 +458,67 @@
           <li><b>Arabic</b><span>Native or bilingual</span></li>
           <li><b>English</b><span>Full professional proficiency</span></li>
         </ul>
+
       </div>
     </section>
 
-    <!-- ============ CONTACT ============ -->
+    <!-- CONTACT -->
     <section id="contact" class="contact">
       <div class="container contact-wrap">
+
         <div>
           <h2 class="section-title">Let's work together</h2>
-          <p class="section-sub">I'm looking for internship and early-career opportunities in software engineering, web development and data analytics.</p>
+          <p class="section-sub">
+            I'm looking for internship and early-career opportunities in software engineering,
+            web development and data analytics.
+          </p>
         </div>
+
         <div class="contact-grid">
+
           <a class="contact-item" href="mailto:rimasschool2021@gmail.com">
             <i class="fas fa-envelope"></i>
             <span><b>Email</b>rimasschool2021@gmail.com</span>
           </a>
+
           <a class="contact-item" href="https://www.linkedin.com/in/rimas-alwassabi-447bab334" target="_blank" rel="noopener">
             <i class="fab fa-linkedin"></i>
             <span><b>LinkedIn</b>Rimas Alwassabi</span>
           </a>
+
           <a class="contact-item" href="https://github.com/Reemi20" target="_blank" rel="noopener">
             <i class="fab fa-github"></i>
             <span><b>GitHub</b>Reemi20</span>
           </a>
+
         </div>
       </div>
     </section>
 
   </main>
 
-  <!-- ============ FOOTER ============ -->
+  <!-- FOOTER -->
   <footer class="footer">
     <p>&copy; <span id="year">2026</span> Rimas Alwassabi · Built with HTML, CSS &amp; JavaScript</p>
+
     <div class="social-links">
-      <a href="https://github.com/Reemi20" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
-      <a href="https://www.linkedin.com/in/rimas-alwassabi-447bab334" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-      <a href="mailto:rimasschool2021@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
-      <a href="#home" class="to-top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></a>
+      <a href="https://github.com/Reemi20" target="_blank" rel="noopener" aria-label="GitHub">
+        <i class="fab fa-github"></i>
+      </a>
+      <a href="https://www.linkedin.com/in/rimas-alwassabi-447bab334" target="_blank" rel="noopener" aria-label="LinkedIn">
+        <i class="fab fa-linkedin"></i>
+      </a>
+      <a href="mailto:rimasschool2021@gmail.com" aria-label="Email">
+        <i class="fas fa-envelope"></i>
+      </a>
+      <a href="#home" class="to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+      </a>
     </div>
   </footer>
 
-  <script src="js/script.js"></script>
+  <!-- Correct JavaScript path -->
+  <script src="script.js"></script>
+
 </body>
 </html>
